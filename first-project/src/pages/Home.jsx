@@ -1,5 +1,3 @@
-import React from 'react'
-
 const Home = () => {
 
   const roll = 12; 
@@ -24,11 +22,14 @@ const Home = () => {
         <p className='capitalize'>Name: {name}</p>
         <p className='capitalize'>Subject: {subject}</p>
         <p>Roll No: {roll}</p>
-        <p>even array elements: {arr.filter(n => n%2 === 0).map(n => <span>{n} </span>)}</p>
+        <p>even array elements: {arr.filter(n => n%2 === 0).map((n,i) => <span key={i}>{n} </span>)}</p>
+        <p>sum of array elements: {arr.reduce((a,b) => a+b,0)}</p>
+        <p>prouct of array elements: {arr.reduce((a,b) => a*b, 1)}</p>
+        <div>{JSON.stringify(product)}</div>
         <div>
           <h1 className='text-xl font-semibold text-red-500'>{product.name}</h1>
-          <del className='text-base text-teal-800'>₹{product.price}</del>
-          <span className='text-base text-red-800'> ₹{(product.price - (product.price * product.discount/100)).toFixed(2)}</span>
+          <del className='text-base text-red-800'>₹{product.price}</del>
+          <span className='text-base text-green -800'> ₹{(product.price - (product.price * product.discount/100)).toFixed(2)}</span>
           <span className='block text-base text-teal-800'>{product.size}</span>
         </div>
       </div>
