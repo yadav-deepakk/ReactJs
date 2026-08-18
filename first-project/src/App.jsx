@@ -3,6 +3,7 @@ import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Signup from "./pages/Signup";
 import Login from "./pages/Login";
+import Courses from "./pages/courses";
 
 const App = () => {
   return (
@@ -11,7 +12,7 @@ const App = () => {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="/home" element={<Home />} />
-          <Route path="/courses" element={<h1>courses</h1>} />
+          <Route path="/courses" element={<Courses />} />
           <Route path="/contactus" element={<h1>contact us</h1>} />
           <Route path="/aboutus" element={<h1>about us</h1>} />
         </Route>
