@@ -10,6 +10,8 @@ const Home = () => {
     {label: "menu", link: "/menu"}, 
     {label: "tabs", link: "/tabs"}, 
     {label: "slider", link: "/slider"}, 
+    {label: "lorem", link: "/lorem"}, 
+    {label: "gradient", link: "/gradient"}, 
   ]
 
   return (
