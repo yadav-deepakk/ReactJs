@@ -4,6 +4,7 @@ import Home from "./pages/Home"
 import BirthdayApp from "./pages/BirthdayApp";
 import ToursApp from "./pages/ToursApp";
 import Reviews from "./pages/Reviews";
+import Accordian from "./pages/Accordian";
 
 const App = () => {
   
@@ -14,6 +15,7 @@ const App = () => {
         <Route path="/birthday" element={<BirthdayApp />}/>
         <Route path="/tours" element={<ToursApp />}/>
         <Route path="/reviews" element={<Reviews />}/>
+        <Route path="/accordian" element={<Accordian />}/>
       </Routes>
     </BrowserRouter>
   )
