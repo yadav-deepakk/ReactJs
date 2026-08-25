@@ -2,9 +2,6 @@ import { useEffect, useState } from "react"
 
 const Menu = () => {
 
-  const buttons = [ "all", "breakfast", "lunch", "dinner" ]
-  const [ activeIndex, setActiveIndex ] = useState(0)
-
   const menuItems = [
 		{img: "https://upload.wikimedia.org/wikipedia/commons/3/3c/BadamMilk.JPG",tittle: "Badam Milkshake", price: "80.00", text: "", tags:"dinner"}, 
 		{img: "https://storage.needpix.com/rsynced_images/dosa-2069313_1280.jpg",tittle: "Dosa", price: "110.00", text: "", tags:"breakfast,lunch"}, 
@@ -12,11 +9,10 @@ const Menu = () => {
 		{img: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pineapple_Juice_fruits-465832.jpg",tittle: "Mixed Fruit Juice", price: "100.00", text: "", tags:"breakfast"}, 
 		{img: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kerala_Veg_Meals.jpg",tittle: "Full Meal", price: "150.00", text: "", tags:"lunch,dinner"}, 
 		{img: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Matar_Panir_mit_Chapati_-_Mutter_Paneer_with_chapati.jpg",tittle: "Matar Paneer", price: "140.00", text: "", tags:"dinner"}, 
-		{img: "https://images.pexels.com/photos/14457500/pexels-photo-14457500.jpeg",tittle: "Noodles", price
-     : "125.00", text: "", tags:"lunch"}, 
+		{img: "https://images.pexels.com/photos/14457500/pexels-photo-14457500.jpeg",tittle: "Noodles", price: "125.00", text: "", tags:"lunch"}, 
 		{img: "https://images.pexels.com/photos/3584/healthy-grass-orange-juice-health.jpg",tittle: "Orange Juice", price: "90.00", text: "", tags:"breakfast,lunch"}, 
 		{img: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fphoto-healthy-tasty-vegetable-rice-fried-rice-plates-table_763111-16793.jpg%3Fw%3D2000&f=1&nofb=1&ipt=3fd83ed26d53ae650b29d4b51a6a7c7d91963f3008fbdfd0f1f905bd64e64479",tittle: "Rice Plate", price: "160.00", text: "", tags:"dinner"}, 
-		{img: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vietnamese_spring_roll.jpg",tittle: "Spring Roll", price: "114.00", text: "", tags:""}, 
+		{img: "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vietnamese_spring_roll.jpg",tittle: "Spring Roll", price: "114.00", text: "", tags:"lunch"}, 
 		{img: "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_Pump_Ka_Sharbat_e_Tarbooz.JPG",tittle: "Watermelon Juice", price: "70.00", text: "", tags:"lunch"}, 
 	]
   const [ menuList, setMenuList ] = useState(null)
@@ -39,6 +35,10 @@ const Menu = () => {
     const timer = setTimeout(()=>setMenuList(menuItems), 1500)
     return ()=>clearTimeout(timer)
   }, [])
+
+  const buttons = [ "all", ...new Set(menuItems.flatMap(item => item.tags.split(",").map(tag => tag.trim()))) ];
+  const [ activeIndex, setActiveIndex ] = useState(0)
+
 
   return (
     <div className="w-full min-h-screen bg-amber-50">
