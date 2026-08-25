@@ -6,21 +6,24 @@ import ToursApp from "./pages/ToursApp";
 import Reviews from "./pages/Reviews";
 import Accordian from "./pages/Accordian";
 import Menu from "./pages/Menu";
+import Tabs from "./pages/Tabs";
 
 const App = () => {
   
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route index element={<Home />} />
         <Route path="/birthday" element={<BirthdayApp />}/>
         <Route path="/tours" element={<ToursApp />}/>
         <Route path="/reviews" element={<Reviews />}/>
         <Route path="/accordian" element={<Accordian />}/>
         <Route path="/menu" element={<Menu />}/>
+        <Route path="/tabs" element={<Tabs />}/>
       </Routes>
     </BrowserRouter>
   )
+  
 }       
 
 export default App
