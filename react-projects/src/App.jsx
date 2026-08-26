@@ -7,6 +7,7 @@ import Reviews from "./pages/Reviews";
 import Accordian from "./pages/Accordian";
 import Menu from "./pages/Menu";
 import Tabs from "./pages/Tabs";
+import Slider from "./pages/Slider";
 
 const App = () => {
   
@@ -20,6 +21,7 @@ const App = () => {
         <Route path="/accordian" element={<Accordian />}/>
         <Route path="/menu" element={<Menu />}/>
         <Route path="/tabs" element={<Tabs />}/>
+        <Route path="/slider" element={<Slider />}/>
       </Routes>
     </BrowserRouter>
   )
