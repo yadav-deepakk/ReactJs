@@ -10,6 +10,7 @@ import Tabs from "./pages/Tabs";
 import Slider from "./pages/Slider";
 import Lorem from "./pages/Lorem";
 import Gradient from "./pages/Gradient";
+import Grocery from "./pages/Grocery";
 
 const App = () => {
   
@@ -26,6 +27,7 @@ const App = () => {
         <Route path="/slider" element={<Slider />}/>
         <Route path="/lorem" element={<Lorem />}/>
         <Route path="/gradient" element={<Gradient />}/>
+        <Route path="/grocery" element={<Grocery />}/>
       </Routes>
     </BrowserRouter>
   )
