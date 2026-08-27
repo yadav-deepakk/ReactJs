@@ -8,7 +8,8 @@ import Accordian from "./pages/Accordian";
 import Menu from "./pages/Menu";
 import Tabs from "./pages/Tabs";
 import Slider from "./pages/Slider";
-import Lorem from "./pages/lorem";
+import Lorem from "./pages/Lorem";
+import Gradient from "./pages/Gradient";
 
 const App = () => {
   
@@ -24,6 +25,7 @@ const App = () => {
         <Route path="/tabs" element={<Tabs />}/>
         <Route path="/slider" element={<Slider />}/>
         <Route path="/lorem" element={<Lorem />}/>
+        <Route path="/gradient" element={<Gradient />}/>
       </Routes>
     </BrowserRouter>
   )
