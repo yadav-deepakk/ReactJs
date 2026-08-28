@@ -12,6 +12,7 @@ import Lorem from "./pages/Lorem";
 import Gradient from "./pages/Gradient";
 import Grocery from "./pages/Grocery";
 import NavBar from "./pages/NavBar";
+import SidebarModal from "./pages/SidebarModal";
 
 const App = () => {
   
@@ -30,6 +31,7 @@ const App = () => {
         <Route path="/gradient" element={<Gradient />}/>
         <Route path="/grocery" element={<Grocery />}/>
         <Route path="/nav" element={<NavBar />}/>
+        <Route path="/sidebar" element={<SidebarModal />}/>
       </Routes>
     </BrowserRouter>
   )
