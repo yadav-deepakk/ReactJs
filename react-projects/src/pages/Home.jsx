@@ -15,6 +15,9 @@ const Home = () => {
     {label: "grocery", link: "/grocery"}, 
     {label: "navbar", link: "/nav"}, 
     {label: "sidebar", link: "/sidebar"}, 
+    {label: "stripe-menu", link: "/stripe-menu"}, 
+    {label: "cart", link: "/cart"}, 
+    {label: "cocktail", link: "/cocktail"}, 
   ]
 
   return (

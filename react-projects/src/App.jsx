@@ -13,6 +13,8 @@ import Gradient from "./pages/Gradient";
 import Grocery from "./pages/Grocery";
 import NavBar from "./pages/NavBar";
 import SidebarModal from "./pages/SidebarModal";
+import CartPage from "./pages/CartPage";
+import {CartContextProvider} from "./context/CartContext";
 
 const App = () => {
   
@@ -32,6 +34,12 @@ const App = () => {
         <Route path="/grocery" element={<Grocery />}/>
         <Route path="/nav" element={<NavBar />}/>
         <Route path="/sidebar" element={<SidebarModal />}/>
+        <Route path="/stripe-menu" element={<SidebarModal />}/>
+        <Route path="/cart" element={
+          <CartContextProvider>
+            <CartPage />
+          </CartContextProvider>
+        }/>
       </Routes>
     </BrowserRouter>
   )
